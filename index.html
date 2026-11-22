@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TEC305 Learning Hub</title>
+<title>Algorithms and Data Structure Learning Hub</title>
 <style>
 :root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f7fb;--card:#fff;--tx:#1d2433;--mu:#667085;--ac:#3b5bdb;--ok:#2b8a3e;--bad:#c92a2a;--bd:#e2e5ee}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -14,15 +14,14 @@ button,input{font:inherit;border-radius:8px;border:1px solid var(--bd);padding:8
 button{cursor:pointer}button.p{background:var(--ac);color:#fff;border-color:var(--ac)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .t{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;margin:6px 0;background:var(--card);width:100%;text-align:left}
-.t[disabled]{opacity:.55;cursor:not-allowed}
+.t[disabled]{opacity:.55;cursor:not-allowed}button[disabled]{opacity:.45;cursor:default}
 .opt{display:block;width:100%;text-align:left;margin:6px 0}
 .ok{color:var(--ok)}.bad{color:var(--bad)}
 .tabs button.on{border-color:var(--ac);color:var(--ac)}
 .sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem}.wr td,.wr th{white-space:normal}td,th{border-bottom:1px solid var(--bd);padding:6px 8px;text-align:left;white-space:nowrap}
 code{background:var(--bg);padding:1px 5px;border-radius:5px}
-.nd{cursor:pointer;transition:transform .45s ease}.nd circle{fill:var(--card);stroke:var(--ac);stroke-width:2}.nd text{fill:var(--tx);text-anchor:middle;font-weight:600;font-size:16px}.nd.sel circle{fill:var(--ac)}.nd.sel text{fill:#fff}svg{max-width:100%;height:auto}h3{font-size:1.05rem;margin:.3rem 0 .6rem}h4{font-size:1rem;margin:1rem 0 .3rem}.ar{display:flex;gap:4px;align-items:center;margin:4px 0;flex-wrap:wrap}.al{width:88px;flex:none}.ac{min-width:34px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;text-align:center;background:var(--card)}.ac.hl{background:var(--ac);color:#fff;border-color:var(--ac)}.ac.dm{opacity:.3}.ac.ok2{border-color:var(--ok);color:var(--ok);font-weight:600}.ac.hl,.ac.ok2{animation:pu .45s}@keyframes pu{from{transform:scale(1.3)}to{transform:scale(1)}}.seg{display:inline-flex;vertical-align:middle}.seg button{border-radius:0;margin-right:-1px}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0;margin-right:0}.seg button.on{background:var(--ac);color:#fff;border-color:var(--ac)}</style></head><body><main>
-<h1>TEC305 Learning Hub</h1>
-<p class="mu">Algorithms and Data Structures: theory and practice, unlocked week by week.</p>
+.nd{cursor:pointer;transition:transform .45s ease}.nd circle{fill:var(--card);stroke:var(--ac);stroke-width:2}.nd text{fill:var(--tx);text-anchor:middle;font-weight:600;font-size:16px}.nd.sel circle{fill:var(--ac)}.nd.sel text{fill:#fff}.nd.q circle{stroke:var(--bad);stroke-width:4}.nd.mv circle{stroke:var(--ok);stroke-width:4}.nd.ph circle{stroke-dasharray:4 3;stroke:var(--mu)}.nd.ph text{fill:var(--mu)}svg{max-width:100%;height:auto}h3{font-size:1.05rem;margin:.3rem 0 .6rem}h4{font-size:1rem;margin:1rem 0 .3rem}.ar{display:flex;gap:4px;align-items:center;margin:4px 0;flex-wrap:wrap}.al{width:88px;flex:none}.ac{min-width:34px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;text-align:center;background:var(--card)}.ac.hl{background:var(--ac);color:#fff;border-color:var(--ac)}.ac.dm{opacity:.3}.ac.ok2{border-color:var(--ok);color:var(--ok);font-weight:600}.ac.hl,.ac.ok2{animation:pu .45s}@keyframes pu{from{transform:scale(1.3)}to{transform:scale(1)}}.seg{display:inline-flex;vertical-align:middle}.seg button{border-radius:0;margin-right:-1px}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0;margin-right:0}.seg button.on{background:var(--ac);color:#fff;border-color:var(--ac)}</style></head><body><main>
+<h1>Algorithms and Data Structure Learning Hub</h1>
 <div id="app"></div>
 </main>
 <script>
@@ -30,7 +29,7 @@ code{background:var(--bg);padding:1px 5px;border-radius:5px}
 var T=[
 {w:1,n:"Intro to Algorithms & Data Structures",th:"An algorithm is a finite set of steps with at least one input and one output. A data structure organises data so operations are efficient. Structures are linear (array, linked list, stack, queue) or non-linear (tree, heap, hash table, graph). Python adds list, tuple, set and dict.",q:"Which of these is a linear data structure?",o:["Binary tree","Graph","Queue","Hash table"],a:2,e:"A queue stores items in sequence. Trees and graphs are non-linear."},
 {w:2,n:"Fundamental Data Structures",h:"1e8d4b5f",th:"Arrays index from 0 with O(1) access. Linked lists chain nodes by pointers (singly, doubly, circular). A stack is LIFO (push/pop), and a queue is FIFO (enqueue/dequeue).",q:"Start with an empty stack. push('a'), push('b'), pop(), push('c'). What does peek() return?",o:["'a'","'b'","'c'","Stack is empty"],a:2,e:"After pop removes 'b', the stack is a, c, so the top is 'c'."},
-{w:3,n:"Trees & Binary Trees",th:"A tree has a root, edges, parents, children and leaves. In a BST, left < node < right. AVL trees keep each balance factor in {-1, 0, +1} using rotations (LL, RR, LR, RL). B-Trees hold many keys per node to cut disk access.",q:"What does an in-order traversal of a BST produce?",o:["Keys in sorted order","Keys in insertion order","Keys level by level","Leaves only"],a:0,e:"In-order visits left, root, right, which gives ascending order in a BST."},
+{w:3,n:"Trees & Binary Trees",th:"A tree is made of nodes joined by edges. The root is the top node; leaf (external) nodes have no children, and internal nodes have at least one. The depth of a node is the number of edges from the root to it; its height is the number of edges on the longest path down to a leaf. The height of the tree is the height of the root. The degree of a node is its number of children, and a forest is a set of separate trees.\n\nIn a binary tree, each node has at most two children (left and right), so each node stores a data item and the addresses of its left and right child. A binary search tree (BST) adds a rule: everything in the left subtree is smaller than the node and everything in the right subtree is larger. To search, compare with the node and go left or right; to insert, search until you reach an empty spot and place the new node there. Deleting has three cases: a leaf is simply removed (Case 1); a node with one child is replaced by that child (Case 2); a node with two children is replaced by its in-order successor, the smallest value in its right subtree, which is then removed from its old spot (Case 3).\n\nAn AVL tree (named after Adelson-Velsky and Landis) is a self-balancing BST. Each node's balance factor is height(left subtree) - height(right subtree) and must stay -1, 0 or +1: +1 means the left side is one level taller, 0 means equal, -1 means the right side is one level taller. If an insertion breaks this, a rotation fixes it: LL or RR (single rotations) or LR or RL (double rotations).\n\nA B-Tree of order m is a balanced search tree that stores up to m-1 keys and m children per node. Holding many keys per node keeps the tree short, which reduces disk reads, so B-Trees are used for database and file-system indexes. Keys are inserted into a leaf; when a leaf overflows, it splits at the median key, which moves up to the parent. Every node except the root needs at least ⌈m/2⌉-1 keys. To delete a key from an internal node, replace it with its in-order predecessor (the largest key in its left subtree) and delete that from its leaf instead. If a node then has too few keys, borrow one through the parent from a sibling that has more than the minimum (left sibling first, then right); if neither can lend, merge the node with a sibling and the parent's separating key.",q:"A node's left subtree has height 3 and its right subtree has height 1. What is its balance factor?",o:["+2, so the tree is not AVL-balanced","+2, which is allowed in an AVL tree","-2, so the tree is not AVL-balanced","0, the tree is balanced"],a:0,e:"Balance factor = height(left) - height(right) = 3 - 1 = +2. AVL trees only allow -1, 0 or +1, so a rotation is needed."},
 {w:5,n:"Advanced Data Structures",th:"Hashing maps a key to an index with a hash function; collisions are handled by e.g. chaining. A heap is a complete binary tree where each parent is >= (max-heap) or <= (min-heap) its children. A graph is vertices plus edges, stored as an adjacency matrix or list. BFS uses a queue, DFS a stack.",q:"In an array-based heap, where is the left child of the node at index i?",o:["i + 1","2i + 1","2i + 2","i / 2"],a:1,e:"Left child is 2i+1 and right child is 2i+2."},
 {w:6,n:"Abstract Data Types",th:"An ADT defines what operations do, not how they are implemented. Stack, queue, list and tree ADTs can each be built on different underlying structures. Benefits: encapsulation, abstraction, information hiding, modularity.",q:"enqueue(1), enqueue(2), enqueue(3), dequeue(). What is at the front now?",o:["1","2","3","Empty"],a:1,e:"FIFO: dequeue removed 1, so 2 is now at the front."},
 {w:7,n:"Sorting Algorithms",th:"Bubble sort swaps adjacent out-of-order pairs; insertion sort inserts each item into the sorted part; selection sort repeatedly picks the minimum. Merge sort and quick sort use divide and conquer for O(n log n) typical time.",q:"One bubble-sort pass (ascending) on [5, 3, 8, 1] gives:",o:["[1, 3, 5, 8]","[3, 5, 1, 8]","[3, 5, 8, 1]","[1, 5, 3, 8]"],a:1,e:"5,3 swap -> 3,5,8,1. 5,8 stay. 8,1 swap -> 3,5,1,8. The largest is now last."},
@@ -53,7 +52,7 @@ function T_(w){return T.filter(function(t){return t.w==w})[0]}
 
 function render(){
  var a=document.getElementById("app"),h="";
- h+='<div class="card"><div class="row" style="justify-content:space-between"><b>Your progress</b><span class="mu">'+T.filter(function(t){return isOpen(t.w)}).length+' of '+T.length+' topics open</span></div>';
+ h+='<div class="card"><div class="row" style="justify-content:space-between"><b>Theory and practice, unlocked week by week</b><span class="mu">'+T.filter(function(t){return isOpen(t.w)}).length+' of '+T.length+' topics open</span></div>';
  h+='<div class="row" style="margin-top:8px"><input id="cd" placeholder="Enter a week or solution code" style="flex:1"><button class="p" onclick="unlock()">Unlock</button></div>';
  if(msg)h+='<div class="mu" style="margin-top:6px">'+msg+'</div>';if(TS===null)h+='<div class="mu" style="margin-top:6px">'+(TF?'Could not check the release time, so scheduled weeks stay locked. Check your connection and refresh.':'Checking release time...')+'</div>';h+='</div>';
  if(!cur){
@@ -62,7 +61,7 @@ function render(){
  }else{var t=T_(cur),p=S.pr[cur]||{att:0,ok:0};
   h+='<div class="card"><button onclick="cur=null;render()">Back</button><h2 style="margin-top:10px">Week '+t.w+': '+esc(t.n)+'</h2>';
   h+='<div class="row tabs"><button class="'+(tab=="ch"?"on":"")+'" onclick="tab=\'ch\';render()">Challenge</button><button class="'+(tab=="th"?"on":"")+'" onclick="tab=\'th\';render()">Theory</button>'+'<button class="'+(tab=="pr"?"on":"")+'" onclick="tab=\'pr\';render()">Practice</button><button class="'+(tab=="so"?"on":"")+'" onclick="tab=\'so\';render()">Solutions</button></div>';
-  if(tab=="ch")h+=chal(t.w);else if(tab=="so")h+=solv(t.w);else if(tab=="th")h+='<p>'+esc(t.th)+'</p>'+(THX[t.w]||'');
+  if(tab=="ch")h+=chal(t.w);else if(tab=="so")h+=solv(t.w);else if(tab=="th")h+='<p>'+esc(t.th).split("\n\n").join('</p><p>')+'</p>'+(THX[t.w]||'');
   else if(DEMO[t.w]){h+='<div class="seg" style="margin-bottom:12px"><button class="'+(pview=="ex"?"on":"")+'" onclick="pview=\'ex\';render()">Explore</button><button class="'+(pview=="tr"?"on":"")+'" onclick="pview=\'tr\';render()">Try it yourself</button></div>'+(pview=="ex"?'<div id="dmroot"></div>':'<div id="vz"></div>')}
   else if(V[t.w]){h+='<div id="vz"></div>'}else{h+='<p><b>'+esc(t.q)+'</b></p><div id="qa">';
    t.o.forEach(function(o,i){h+='<button class="opt" onclick="ans('+i+')">'+esc(o)+'</button>'});
@@ -129,14 +128,20 @@ function f2(){var b=[],c="",fw=[],F=[];
  function B(){fw.push(c);c=b.pop();P("Back: push the current page onto Forward, pop Back to get the current page.")}
  function Fw(){b.push(c);c=fw.pop();P("Forward: push the current page onto Back, pop Forward to get the current page.")}
  ["Google","YouTube","Wikipedia","Facebook","Amazon"].forEach(V);B();B();B();V("Netflix");B();Fw();return F}
-function f3(){function L(a){return a.map(function(x,i){return{l:"Level "+(i+1),a:x}})}
- return[{c:"Insert 10: it becomes the root.",r:L([[10]])},
- {c:"Insert 20: larger, so it goes to the right of 10.",r:L([[10],[20]])},
- {c:"Insert 30: larger again, so right of 20. Already a chain.",r:L([[10],[20],[30]])},
- {c:"Insert 40 and 50 into a plain BST: a chain of height 5. Search is O(n), like a linked list.",r:L([[10],[20],[30],[40],[50]])},
- {c:"An AVL tree rotates after inserting 30: 20 becomes the root.",r:L([[20],[10,30]])},
- {c:"Insert 40 and 50: another rotation keeps the tree at height 3.",r:L([[20],[10,40],[30,50]])},
- {c:"Search now takes at most 3 steps. AVL keeps O(log n) even when scores arrive in order.",r:L([[20],[10,40],[30,50]])}]}
+function tgr(v,red,grn){var p=[],l=[],f=[],e=[],m={},h;v.forEach(function(x,i){if(x==null)return;var L=Math.floor(Math.log2(i+1)),k=i-(Math.pow(2,L)-1);m[i]=p.length;if(x===red)h=p.length;p.push([20+(k+.5)*260/Math.pow(2,L),36+L*60]);l.push(x);f.push(grn&&grn.indexOf(x)>=0?"#2b8a3e":"")});
+ v.forEach(function(x,i){if(x!=null&&i>0)e.push([m[(i-1)>>1],m[i]])});return{p:p,e:e,l:l,f:f,h:h}}
+function f3(){var ch=[];ch[0]=10;ch[2]=20;ch[6]=30;ch[14]=40;ch[30]=50;
+ function C(n){return ch.map(function(x,i){return[0,2,6,14,30].indexOf(i)<n?x:null})}
+ var u=[];u[0]=20;u[1]=10;u[2]=30;u[6]=40;u[14]=50;
+ return[{c:"Plain BST. Insert 10: it becomes the root.",g:tgr(C(1))},
+ {c:"Insert 20: larger than 10, so it goes to the right.",g:tgr(C(2))},
+ {c:"Insert 30: larger again, so it goes right of 20. Already a chain.",g:tgr(C(3))},
+ {c:"Insert 40 and 50: a chain with height 4. Searching for 50 visits every node: O(n), like a linked list.",g:tgr(C(5))},
+ {c:"Now an AVL tree. After inserting 10, 20, 30, node 10 has balance factor (-1) - 1 = -2 (an empty subtree has height -1). The new node is in the right subtree of the right subtree: the RR case.",g:tgr(C(3),10)},
+ {c:"RR rotation at 10: 20 becomes the root, with 10 on the left and 30 on the right. Every balance factor is now 0.",g:tgr([20,10,30])},
+ {c:"Insert 40 (right of 30) and then 50 (right of 40). The lowest unbalanced node is 30, with balance factor -2: another RR case.",g:tgr(u,30)},
+ {c:"RR rotation at 30: 40 takes its place, with 30 as its left child and 50 as its right child. This also fixes 20.",g:tgr([20,10,40,null,null,30,50])},
+ {c:"The tree has height 2, so a search takes at most 3 steps. AVL keeps O(log n) even when scores arrive in increasing order.",g:tgr([20,10,40,null,null,30,50],null,[10,20,30,40,50])}]}
 function f5(){return[{c:"Max-heap of patients (severity, arrival). Alice arrives (5, #1): she becomes the root.",r:[{l:"Heap array",a:["Alice 5#1"],h:[0]}]},
  {c:"Bob arrives (4, #2): added at the end. 4 is less than 5, so no swap.",r:[{l:"Heap array",a:["Alice 5#1","Bob 4#2"],h:[1]}]},
  {c:"Charlie arrives (5, #3): added at the end. Same severity as parent Alice, but Alice arrived earlier, so no swap.",r:[{l:"Heap array",a:["Alice 5#1","Bob 4#2","Charlie 5#3"],h:[2]}]},
@@ -458,6 +463,13 @@ var THX={2:'<h4>Real-life examples</h4><ul>'+[
 ["Stack","A pile of plates in a cafeteria. You add a plate on top and take a plate from the top, so the last plate put on is the first one used (last in, first out).","The Undo button in a text editor: the last change you made is the first one undone."],
 ["Queue","A line at a coffee shop. The first person to join is the first to be served, and new people join at the back (first in, first out).","A printer queue: documents print in the order they were sent."]
 ].map(function(e){return'<li style="margin:6px 0"><b>'+e[0]+':</b> '+e[1]+' <span class="mu">In software: '+e[2]+'</span></li>'}).join("")+'</ul>'};
+THX[3]='<h4>Real-life examples</h4><ul>'+[
+["Tree","The folders on your computer. Each folder sits inside one parent folder and can hold many subfolders, and the top folder (the drive) is the root.","A file system, or a web page, where HTML elements sit inside other elements."],
+["Binary tree","A knockout tournament bracket. Each match is fed by exactly two earlier matches, a left one and a right one.","An expression tree for (3 + 4) x 2: each operator has a left and a right operand."],
+["Binary search tree","A “guess my number” game where you are told higher or lower. Each answer tells you which half to keep looking in.","A sorted collection of scores or usernames that can be searched and updated quickly."],
+["AVL tree","A hanging mobile. When one side gets too heavy, you rearrange the pieces so both sides hang level again.","An in-memory index that must stay fast even when data arrives already sorted."],
+["B-Tree","A printed dictionary with guide words at the top of each page. One glance tells you which of many pages to turn to, so you only open a few pages.","Database and file-system indexes, where each node fills one disk block."]
+].map(function(e){return'<li style="margin:6px 0"><b>'+e[0]+':</b> '+e[1]+' <span class="mu">In software: '+e[2]+'</span></li>'}).join("")+'</ul>';
 var V={};
 function rec(ok){var p=S.pr[cur]=S.pr[cur]||{att:0,ok:0};p.att++;if(ok)p.ok=1;save()}
 function $(i){return document.getElementById(i)}
@@ -534,27 +546,316 @@ V[2]=qNew;
 /* ---- Week 3 (BST search path) and Week 6 (traversals); 7 or 15 nodes ---- */
 var tr={n:7};
 function tPos(i){var l=Math.floor(Math.log2(i+1)),k=i-(Math.pow(2,l)-1);return[(k+.5)*320/Math.pow(2,l),28+l*55]}
-function tOrd(ty,i,n,o){if(i>=n)return o;if(ty=="pre-order")o.push(i);tOrd(ty,2*i+1,n,o);if(ty=="in-order")o.push(i);tOrd(ty,2*i+2,n,o);if(ty=="post-order")o.push(i);return o}
-function tNew(k,ty,n){n=n||tr.n||7;var s=new Set();while(s.size<n)s.add(1+Math.floor(Math.random()*99));var a=Array.from(s).sort(function(x,y){return x-y}),v=[];
- tOrd("in-order",0,n,[]).forEach(function(p,i){v[p]=a[i]});tr={k:k,n:n,ty:ty||tr.ty||"in-order",v:v,t:v[Math.floor(Math.random()*n)],vis:[],m:""};tDraw()}
-function tDraw(){var t=tr,h='<div class="row tabs">',L=t.n>7?4:3;
- [7,15].forEach(function(n){h+='<button class="'+(t.n==n?"on":"")+'" onclick="tNew(tr.k,tr.ty,'+n+')">'+n+' nodes</button>'});h+='</div>';
- if(t.k=="t"){h+='<div class="row tabs">';["in-order","pre-order","post-order"].forEach(function(k){h+='<button class="'+(t.ty==k?"on":"")+'" onclick="tNew(\'t\',\''+k+'\')">'+k+'</button>'});
+function tOrd(ty,i,v,o){if(i>=15||v[i]==null)return o;if(ty=="pre-order")o.push(i);tOrd(ty,2*i+1,v,o);if(ty=="in-order")o.push(i);tOrd(ty,2*i+2,v,o);if(ty=="post-order")o.push(i);return o}
+/* Random BST with exactly L levels (root = level 1). The shape varies, so it is usually not a complete tree. */
+function tShape(L,noFull){var cap=Math.pow(2,L)-1,on,i,c;
+ for(var g=0;g<200;g++){on=[];var leaf=Math.pow(2,L-1)-1+Math.floor(Math.random()*Math.pow(2,L-1));for(i=leaf;;i=(i-1)>>1){on[i]=1;if(!i)break}
+  for(i=1;i<cap;i++)if(!on[i]&&on[(i-1)>>1]&&Math.random()<.62)on[i]=1;
+  c=on.filter(function(x){return x}).length;if(c>=L+1&&!(noFull&&c==cap))break}
+ var ix=tOrd("in-order",0,on,[]),s=new Set();while(s.size<ix.length)s.add(1+Math.floor(Math.random()*99));
+ var a=Array.from(s).sort(function(x,y){return x-y}),v=[];ix.forEach(function(p,j){v[p]=a[j]});return v}
+function tCount(v){return v.filter(function(x){return x!=null}).length}
+function tNew(k,ty,L){L=L||tr.L||3;var v=tShape(L),pr=v.filter(function(x){return x!=null});
+ tr={k:k,L:L,n:pr.length,ty:ty||tr.ty||"in-order",v:v,t:pr[Math.floor(Math.random()*pr.length)],vis:[],m:""};tDraw()}
+/* ---- Week 3 practice groups: Tree terms, BST, AVL tree, B-Tree ---- */
+var W3G=[["Tree terms",[["tm","Node terms"],["d","Max depth"]]],["BST",[["s","Search"],["i","Insert"],["x","Delete"]]],["AVL tree",[["b","Balance factor"],["ai","Insert & rotate"]]],["B-Tree",[["Bs","Search"],["Bi","Insert"],["Bd","Delete"]]]];
+function rnd(n){return Math.floor(Math.random()*n)}
+function sg(x){return x>0?"+"+x:""+x}
+function w3Go(k){if(k.charAt(0)=="B")btNew(k);else tMode(k)}
+function w3Menu(k){var h='<div class="seg" style="margin-bottom:8px;flex-wrap:wrap">',g0=W3G[0];
+ W3G.forEach(function(g){var on=g[1].some(function(o){return o[0]==k});if(on)g0=g;h+='<button class="'+(on?"on":"")+'" onclick="w3Go(\''+g[1][0][0]+'\')">'+g[0]+'</button>'});
+ h+='</div><div class="row tabs">';g0[1].forEach(function(o){h+='<button class="'+(o[0]==k?"on":"")+'" onclick="w3Go(\''+o[0]+'\')">'+o[1]+'</button>'});
+ return h+'</div>'}
+
+/* binary trees stored as arrays: index i has children 2i+1 and 2i+2 (at most 4 levels = 15 slots) */
+function tH(v,i){return i>=15||v[i]==null?-1:1+Math.max(tH(v,2*i+1),tH(v,2*i+2))}
+function tIns(v,x){var i=0;while(i<15&&v[i]!=null)i=x<v[i]?2*i+1:2*i+2;return i}
+function tShuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function tKids(v,i){return(2*i+1<15&&v[2*i+1]!=null?1:0)+(2*i+2<15&&v[2*i+2]!=null?1:0)}
+function tToN(v,i){return i<15&&v[i]!=null?{k:v[i],l:tToN(v,2*i+1),r:tToN(v,2*i+2)}:null}
+function tPut(v,i,n){if(!n)return;v[i]=n.k;tPut(v,2*i+1,n.l);tPut(v,2*i+2,n.r)}
+function tClr(v,i){if(i>=15||v[i]==null)return;v[i]=null;tClr(v,2*i+1);tClr(v,2*i+2)}
+function tBF(i){var v=tr.v;return tH(v,2*i+1)-tH(v,2*i+2)}
+function tAVL(){var ok=1;tr.v.forEach(function(x,i){if(x!=null&&Math.abs(tBF(i))>1)ok=0});return ok}
+
+/* AVL helpers (linked nodes) */
+function nH(n){return n?1+Math.max(nH(n.l),nH(n.r)):-1}
+function rotR(z){var y=z.l;z.l=y.r;y.r=z;return y}
+function rotL(z){var y=z.r;z.r=y.l;y.l=z;return y}
+function avlIns(n,x){if(!n)return{k:x,l:null,r:null};if(x<n.k)n.l=avlIns(n.l,x);else n.r=avlIns(n.r,x);var b=nH(n.l)-nH(n.r);
+ if(b>1){if(x<n.l.k)return rotR(n);n.l=rotL(n.l);return rotR(n)}
+ if(b<-1){if(x>n.r.k)return rotL(n);n.r=rotR(n.r);return rotL(n)}return n}
+function aiFind(v,p){for(var i=p;;i=(i-1)>>1){if(Math.abs(tH(v,2*i+1)-tH(v,2*i+2))>1)return i;if(!i)return -1}}
+function aiCase(z,p){var path=[];for(var i=p;i!=z;i=(i-1)>>1)path.unshift(i);return(path[0]==2*z+1?"L":"R")+(path[1]==2*path[0]+1?"L":"R")}
+function aiGen(){var want=Math.random()<.2?"none":["LL","RR","LR","RL"][rnd(4)];
+ for(var g=0;g<3000;g++){var n=null,c=3+rnd(4),s=new Set();while(s.size<c)s.add(1+rnd(99));s.forEach(function(x){n=avlIns(n,x)});
+  if(nH(n)!=2)continue;var v=[];tPut(v,0,n);var x=1+rnd(99);if(v.indexOf(x)>=0)continue;var p=tIns(v,x);if(p>=15)continue;
+  var w=v.slice();w[p]=x;var z=aiFind(w,p);if((z<0?"none":aiCase(z,p))==want||g>2500)return{v:v,x:x}}
+ return{v:[50,30,70],x:60}}
+function aiRot_unused(){var v=tr.v,z=tr.z,n=tToN(v,z),c=tr.cs;
+ if(c=="LL")n=rotR(n);else if(c=="RR")n=rotL(n);else if(c=="LR"){n.l=rotL(n.l);n=rotR(n)}else{n.r=rotR(n.r);n=rotL(n)}
+ tClr(v,z);tPut(v,z,n)}
+
+/* node-terms questions */
+var TMQ={leaf:"Tap every <b>leaf</b> node, then press Check.",int:"Tap every <b>internal</b> node, then press Check.",dep:"What is the <b>depth</b> of node X?",hgt:"What is the <b>height</b> of node X?",deg:"What is the <b>degree</b> of node X?",th:"What is the <b>height of the tree</b>?"};
+var TMH={leaf:"A leaf (external) node has no children.",int:"An internal node has at least one child. The root counts too if it has children.",dep:"Depth is the number of edges from the root down to the node. The root has depth 0.",hgt:"Height is the number of edges on the longest path from the node down to a leaf. A leaf has height 0.",deg:"Degree is the number of children (branches) of the node.",th:"The height of the tree is the height of the root: the number of edges on the longest path from the root to a leaf."};
+function tmQs(v){var ids=[];v.forEach(function(x,i){if(x!=null)ids.push(i)});
+ function pick(f){var c=tShuf(ids.filter(f));return c.length?c[0]:ids[0]}
+ return tShuf([{ty:"leaf"},{ty:"int"},{ty:"dep",n:pick(function(i){return i>0})},{ty:"hgt",n:pick(function(i){return i>0&&tKids(v,i)>0})},{ty:"deg",n:pick(function(){return 1})},{ty:"th"}]).slice(0,5)}
+function tmNext(){var t=tr;t.w=0;t.sel=[];t.qi++;if(t.qi>=t.q.length){t.done=1;rec(true);t.m+=' <b>All questions done.</b> Press New tree for another set.'}}
+
+function tMode(k,L){L=L||tr.L||3;if(k=="s"||k=="t"){tNew(k,null,L);return}
+ var v,x,g,o={k:k,L:L,ty:tr.ty,vis:[],sel:[],m:"",w:0,done:0,ph:0};
+ if(k=="i"){do{v=tShape(L,1);g=0;do{x=1+rnd(99)}while((v.indexOf(x)>=0||tIns(v,x)>=15)&&++g<300)}while(g>=300);o.t=x;o.m="Start at the root and tap each node you pass, then tap the empty spot where "+x+" belongs."}
+ else if(k=="ai"){var r=aiGen();v=r.v;o.t=r.x;o.m="First insert it as in a normal BST: tap each node you pass, then the empty spot."}
+ else if(k=="x"){v=tShape(L);var cs={0:[],1:[],2:[]};v.forEach(function(y,i){if(y!=null)cs[tKids(v,i)].push(i)});
+  var c=tShuf([0,1,2].filter(function(c){return cs[c].length}))[0];o.z=tShuf(cs[c])[0];o.t=v[o.z];o.m="Start at the root and tap each node you visit until you reach "+o.t+"."}
+ else if(k=="tm"){v=tShape(L);o.q=tmQs(v);o.qi=0}
+ else v=tShape(k=="d"?3+rnd(2):L);
+ o.v=v;o.n=tCount(v);
+ if(k=="b"){var ids=[];v.forEach(function(x,i){if(x!=null)ids.push(i)});tShuf(ids);
+  var un=ids.filter(function(i){return Math.abs(tH(v,2*i+1)-tH(v,2*i+2))>1});
+  o.q=tShuf(un.slice(0,1).concat(ids.filter(function(i){return i!==un[0]})).slice(0,4));o.qi=0}
+ tr=o;tDraw()}
+
+function tDraw(){var t=tr,h='',c2='',k=t.k,ph=t.ph,live=!t.done,st=t.steps?t.steps[t.si]:null,tv=st?st.v:t.v;
+ if(k!="t")h+=w3Menu(k);
+ if(k!="d"&&k!="ai"){h+='<div class="row tabs">';[3,4].forEach(function(n){h+='<button class="'+(t.L==n?"on":"")+'" onclick="tMode(tr.k,'+n+')">'+n+' levels</button>'});h+='</div>'}
+ var inp=' <input id="tbf" type="number" style="width:76px" onkeydown="if(event.keyCode==13)tCheck()"> <button class="p" onclick="tCheck()">Check</button>';
+ if(k=="t"){h+='<div class="row tabs">';["in-order","pre-order","post-order"].forEach(function(x){h+='<button class="'+(t.ty==x?"on":"")+'" onclick="tNew(\'t\',\''+x+'\')">'+x+'</button>'});
   h+='</div><p>Tap the nodes in <b>'+t.ty+'</b> order. In-order: left, root, right. Pre-order: root, left, right. Post-order: left, right, root.</p>'}
- else h+='<p>Find <b>'+t.t+'</b> in this binary search tree. Start at the root and tap each node you would visit.</p>';
+ else if(k=="s")h+='<p>Find <b>'+t.t+'</b> in this binary search tree. Start at the root and tap each node you would visit.</p>';
+ else if(k=="i")h+='<p>Insert <b>'+t.t+'</b> into this binary search tree. Tap each node you compare with, then tap the dashed empty spot where it goes.</p>';
+ else if(k=="x"){h+='<p>Delete <b>'+t.t+'</b> from this binary search tree. There are three cases: the node is a leaf, has one child, or has two children.</p>';
+  if(ph==1&&live)c2+='<div class="row"><button onclick="xCase(0)">Case 1: leaf (no children)</button><button onclick="xCase(1)">Case 2: one child</button><button onclick="xCase(2)">Case 3: two children</button></div>'}
+ else if(k=="ai"){h+='<p>Insert <b>'+t.t+'</b> into this AVL tree, then fix any imbalance with a rotation.</p>';
+  if(ph==1&&live)c2+='<div class="row"><button onclick="aiOk()">Still balanced</button></div>';
+  if(ph==2&&live)c2+='<div class="row">'+["LL","RR","LR","RL"].map(function(c){return'<button onclick="aiPick(\''+c+'\')">'+c+' rotation</button>'}).join("")+'</div>';
+  if(st)c2+='<div class="card" style="margin:6px 0"><b>Rotation, step by step</b><p style="min-height:3em;margin:6px 0">'+st.c+'</p><div class="row"><button onclick="aiStep(-1)"'+(t.si?'':' disabled')+'>Prev</button><button class="p" onclick="aiStep(1)"'+(t.si<t.steps.length-1?'':' disabled')+'>Next</button><span class="mu">Step '+(t.si+1)+' of '+t.steps.length+'</span></div></div>'}
+ else if(k=="b"){h+='<p>Balance factor = height(left subtree) - height(right subtree). Height counts edges: a leaf has height 0 and an empty subtree has height -1.</p>';
+  if(live){if(!t.ph)c2+='<p><b>Question '+(t.qi+1)+' of '+t.q.length+':</b> what is the balance factor of the node outlined in red, <b>'+t.v[t.q[t.qi]]+'</b>?'+inp+'</p>';
+   else c2+='<p><b>Last question:</b> is this whole tree AVL-balanced (every node\'s balance factor is -1, 0 or +1)?</p><div class="row"><button onclick="tAv(1)">Yes</button><button onclick="tAv(0)">No</button></div>'}}
+ else if(k=="tm"){h+='<p>Tree terms: root, leaf, internal node, depth, height and degree.</p>';
+  if(live){var q=t.q[t.qi];c2+='<p><b>Question '+(t.qi+1)+' of '+t.q.length+':</b> '+TMQ[q.ty].replace("X",'<b>'+(q.n!==undefined?t.v[q.n]:"")+'</b>')+(q.n!==undefined?' (outlined in red)':'')+(q.ty=="leaf"||q.ty=="int"?'</p><button class="p" onclick="tCheck()">Check</button>':inp+'</p>')}}
+ else{h+='<p>The <b>maximum depth</b> of a binary tree is the number of nodes on the longest path from the root down to a leaf (count both ends).</p>';if(live)c2+='<p>What is the maximum depth of this tree?'+inp+'</p>'}
+ var ix=[],mx=0;tv.forEach(function(x,i){if(x!=null){ix.push(i);mx=Math.max(mx,i)}});
+ var ph_=[];if((k=="i"||k=="ai")&&ph==0&&live)ix.forEach(function(i){[2*i+1,2*i+2].forEach(function(c){if(c<15&&tv[c]==null){ph_.push(c);mx=Math.max(mx,c)}})});
+ var L=Math.floor(Math.log2(mx+1))+1;if(t.steps)t.steps.forEach(function(s){s.v.forEach(function(x,i){if(x!=null)L=Math.max(L,Math.floor(Math.log2(i+1))+1)})});
+ var r=L>3?15:20,bfl=k=="ai"&&(ph>=2||t.done),pos={};
  h+='<svg viewBox="0 0 320 '+(58+(L-1)*55)+'" width="340">';
- t.v.forEach(function(v,i){if(i>0){var a=tPos((i-1)>>1),b=tPos(i);h+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="var(--mu)"/>'}});
- t.v.forEach(function(v,i){var p=tPos(i);h+=svgN(p[0],p[1],v,t.vis.indexOf(i)>=0?"sel":"","tTap("+i+")",t.n>7?15:22)});
- $("vz").innerHTML=h+'</svg><p>Sequence: <b>'+(t.vis.map(function(i){return t.v[i]}).join(" &rarr; ")||"-")+'</b></p><p id="mm">'+t.m+'</p><button onclick="tNew(tr.k)">New tree</button>'}
-function tTap(i){var t=tr,n=t.vis.length,l=n?t.vis[n-1]:-1,e;
- if(t.k=="t")e=tOrd(t.ty,0,t.n,[])[n];else e=!n?0:(t.v[l]==t.t?-1:(t.t<t.v[l]?2*l+1:2*l+2));
- if(e===undefined||e<0)return;
- if(i!=e){rec(false);t.m='<span class="bad">Not that one.</span> '+(t.k=="t"?"Re-read the "+t.ty+" rule.":(!n?"Start at the root.":"Compare "+t.t+" with "+t.v[l]+": smaller goes left, larger goes right."))}
- else{t.vis.push(i);var d=t.k=="t"?t.vis.length==t.n:t.v[i]==t.t;
-  if(d){rec(true);t.m='<span class="ok">'+(t.k=="t"?"Traversal complete!":"Found "+t.t+" after "+t.vis.length+" node(s).")+'</span>'}
-  else t.m=t.k=="t"?"Correct. Next node?":"Compare "+t.t+" with "+t.v[i]+", then tap the next node."}
+ ix.concat(ph_).forEach(function(i){if(i>0){var a=tPos((i-1)>>1),b=tPos(i);h+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="var(--mu)"'+(ph_.indexOf(i)>=0?' stroke-dasharray="4 3"':'')+'/>'}});
+ ix.forEach(function(i){var p=tPos(i),qn=live&&((k=="b"&&!t.ph&&t.q[t.qi]==i)||(k=="tm"&&t.q[t.qi].n===i)||(k=="x"&&ph>=1&&i==t.z)||(k=="ai"&&ph==2&&i==t.z)),
+  c=((t.vis.indexOf(i)>=0||(k=="tm"&&t.sel.indexOf(i)>=0))?"sel":"")+(qn?" q":"")+(st&&st.hl.indexOf(tv[i])>=0?" mv":"");pos[tv[i]]=p;
+  h+=svgN(p[0],p[1],tv[i],c,"tTap("+i+")",r).replace('<g ','<g data-v="'+tv[i]+'" ');
+  if(bfl){var bf=tH(tv,2*i+1)-tH(tv,2*i+2);h+='<text class="bfl" x="'+(p[0]+r+2)+'" y="'+(p[1]-r+4)+'" style="font-size:11px;font-weight:600;fill:'+(Math.abs(bf)>1?"var(--bad)":"var(--mu)")+'">'+sg(bf)+'</text>'}});
+ ph_.forEach(function(i){var p=tPos(i);h+=svgN(p[0],p[1],"+","ph","tTap("+i+")",r)});
+ h+='</svg>';if(bfl)h+='<p class="mu" style="margin-top:0">Small numbers show each node\'s balance factor.</p>';
+ if(k=="s"||k=="t"||((k=="i"||k=="x"||k=="ai")&&ph==0))h+='<p>Sequence: <b>'+(t.vis.map(function(i){return tv[i]}).join(" &rarr; ")||"-")+'</b></p>';
+ $("vz").innerHTML=h+c2+'<p id="mm">'+t.m+'</p><button onclick="tMode(tr.k)">New tree</button>';
+ var from=t.from;t.from=null;
+ if(from){var gs=document.querySelectorAll('#vz g[data-v]');gs.forEach(function(g){var a=from[g.getAttribute("data-v")];if(a){g.style.transition="none";g.style.transform="translate("+a[0]+"px,"+a[1]+"px)"}});
+  document.querySelectorAll('#vz line,#vz .bfl').forEach(function(e){e.style.opacity=0});
+  void document.body.offsetWidth;
+  gs.forEach(function(g){var b=pos[g.getAttribute("data-v")];g.style.transition="transform .6s ease";g.style.transform="translate("+b[0]+"px,"+b[1]+"px)"});
+  setTimeout(function(){document.querySelectorAll('#vz line,#vz .bfl').forEach(function(e){e.style.transition="opacity .3s";e.style.opacity=1})},600)}
+ t.pos=pos;var f=$("tbf");if(f&&f.focus&&live)f.focus()}
+function aiStep(d){var t=tr;if(!t.steps)return;var j=Math.max(0,Math.min(t.steps.length-1,t.si+d));if(j==t.si)return;t.from=t.pos;t.si=j;tDraw()}
+function tCheck(){var t=tr,v=t.v,e=$("tbf"),x;if(t.done)return;
+ if(t.k=="tm"){var q=t.q[t.qi],ok,ans;
+  if(q.ty=="leaf"||q.ty=="int"){var want=[];v.forEach(function(y,i){if(y!=null&&((tKids(v,i)==0)==(q.ty=="leaf")))want.push(i)});
+   ok=want.length==t.sel.length&&want.every(function(i){return t.sel.indexOf(i)>=0});ans=(q.ty=="leaf"?"The leaves are ":"The internal nodes are ")+want.map(function(i){return v[i]}).join(", ")+"."}
+  else{if(!e||e.value==="")return;var a=q.ty=="dep"?Math.floor(Math.log2(q.n+1)):q.ty=="hgt"?tH(v,q.n):q.ty=="deg"?tKids(v,q.n):tH(v,0);ok=+e.value==a;ans="The answer is "+a+"."}
+  if(ok){t.m='<span class="ok">Correct.</span> '+TMH[q.ty];tmNext()}
+  else{rec(false);t.w++;if(t.w<2)t.m='<span class="bad">Not quite.</span> '+TMH[q.ty];else{t.m='<span class="bad">Not quite.</span> '+ans+' '+TMH[q.ty];tmNext()}}
+  tDraw();return}
+ if(!e||e.value==="")return;x=+e.value;
+ if(t.k=="d"){var d=tH(v,0)+1;
+  if(x==d){rec(true);t.done=1;var i=0,pth=[];while(i<15&&v[i]!=null){pth.push(i);i=tH(v,2*i+1)>=tH(v,2*i+2)?2*i+1:2*i+2}t.vis=pth;
+   t.m='<span class="ok">Correct: '+d+' nodes on the longest path (highlighted).</span> Measured in edges, the height of the tree is '+(d-1)+'. Watch which way a question counts!'}
+  else{rec(false);t.w++;t.m='<span class="bad">Not quite.</span> '+(t.w<2?'Find the deepest leaf and count every node from the root to it, including the root and the leaf.':'Hint: the deepest leaf is on level '+d+' if the root is level 1.')}
+  tDraw();return}
+ var n=t.q[t.qi],bf=tBF(n),hl=tH(v,2*n+1),hr=tH(v,2*n+2);
+ if(x==bf){t.w=0;t.m='<span class="ok">Correct.</span> '+hl+' - ('+hr+') = '+sg(bf)+(Math.abs(bf)>1?': outside -1..+1, so this node is <b>unbalanced</b> and an AVL tree would rotate here.':': within -1..+1, so this node is fine.');
+  t.qi++;if(t.qi>=t.q.length)t.ph=1}
+ else{rec(false);t.w++;t.m='<span class="bad">Not quite.</span> '+(t.w<2?'Work out the height of the left subtree and the right subtree of '+v[n]+', then subtract right from left.':'Left subtree height = '+hl+', right subtree height = '+hr+'.')}
  tDraw()}
-V[3]=function(){tNew("s")};V[6]=function(){tNew("t")};
+function tAv(y){var t=tr,ok=tAVL();if(t.done)return;
+ if(!!y==!!ok){rec(true);t.done=1;var bad=[];t.v.forEach(function(x,i){if(x!=null&&Math.abs(tBF(i))>1)bad.push(x)});
+  t.m='<span class="ok">Correct.</span> '+(ok?'Every node has a balance factor of -1, 0 or +1.':'Unbalanced node(s): '+bad.join(", ")+'. An AVL tree would never let this happen: it rotates straight after the insertion that breaks the rule.')}
+ else{rec(false);t.m='<span class="bad">Not quite.</span> Check every node, not just the ones you were asked about. One node outside -1..+1 is enough to make the tree unbalanced.'}
+ tDraw()}
+
+/* BST delete: choose the case, then do it */
+function xCase(c){var t=tr,v=t.v,z=t.z,kc=tKids(v,z);if(t.done||t.ph!=1)return;
+ if(c!=kc){rec(false);t.m='<span class="bad">Not quite.</span> Count the children of '+t.t+': 0 children = Case 1, 1 child = Case 2, 2 children = Case 3.';tDraw();return}
+ t.w=0;if(!kc){v[z]=null;t.vis=[];t.done=1;rec(true);t.m='<span class="ok">Case 1.</span> '+t.t+' is a leaf, so it is simply removed: its parent\'s pointer becomes null.'}
+ else{t.ph=2;t.m=kc==1?'Case 2: '+t.t+' has one child. Tap the node that takes its place.':'Case 3: '+t.t+' has two children. Tap its <b>in-order successor</b>: the smallest value in its right subtree. It will replace '+t.t+'.'}
+ tDraw()}
+function xTap(i){var t=tr,v=t.v,z=t.z;
+ if(tKids(v,z)==1){var c=v[2*z+1]!=null?2*z+1:2*z+2;
+  if(i!=c){rec(false);t.m='<span class="bad">Not that one.</span> '+t.t+' has only one child, and that child (with everything below it) moves up.';return}
+  var sub=tToN(v,c);tClr(v,z);tPut(v,z,sub);t.vis=[];t.done=1;rec(true);t.m='<span class="ok">Case 2 done.</span> '+v[z]+' and its subtree moved up into the place of '+t.t+'. The BST order is unchanged.';return}
+ var s=2*z+2;while(2*s+1<15&&v[2*s+1]!=null)s=2*s+1;
+ if(i!=s){rec(false);t.w++;t.m='<span class="bad">Not that one.</span> '+(t.w<2?'Go to the right child of '+t.t+' once, then keep going left until there is no left child.':'The in-order successor is '+v[s]+'.');return}
+ var sv=v[s];v[z]=sv;var sub=tToN(v,2*s+2);tClr(v,s);tPut(v,s,sub);t.vis=[];t.done=1;rec(true);
+ t.m='<span class="ok">Case 3 done.</span> '+sv+' was copied into the place of '+t.t+', then removed from its old spot'+(sub?' (its right child moved up)':'')+'. '+sv+' works because it is larger than everything on the left and smaller than everything else on the right.'}
+
+/* AVL insert & rotate */
+function aiTap(i){var t=tr,v=t.v,z=t.z;
+ if(z>=0&&i==z){t.ph=2;t.w=0;t.m='<span class="ok">Correct.</span> '+v[z]+' has balance factor '+sg(tH(v,2*z+1)-tH(v,2*z+2))+'. Which rotation fixes it? Look at the path from '+v[z]+' down to '+t.t+'.'}
+ else{rec(false);t.w++;t.m='<span class="bad">Not that one.</span> '+(z<0?'Check again: every node is still within -1..+1.':t.w<2?'Start at the new node and move up towards the root, working out each balance factor. The first node outside -1..+1 is the one to fix.':'Look at node '+v[z]+': its balance factor is '+sg(tH(v,2*z+1)-tH(v,2*z+2))+'.')}}
+function aiOk(){var t=tr;if(t.done||t.ph!=1)return;
+ if(t.z<0){t.done=1;rec(true);t.vis=[];t.m='<span class="ok">Correct.</span> Every balance factor is still -1, 0 or +1, so no rotation is needed.';t.ph=2}
+ else{rec(false);t.m='<span class="bad">Not quite.</span> At least one node is now outside -1..+1. Work up from the new node, checking each balance factor.'}
+ tDraw()}
+function aiPick(c){var t=tr,v=t.v,z=t.z,cs=t.cs,W={L:"left",R:"right"};if(t.done||t.ph!=2)return;
+ if(c!=cs){rec(false);t.w++;t.m='<span class="bad">Not quite.</span> '+(t.w<2?'From '+v[z]+', is the first step towards '+t.t+' to the left or right? And the second step? LL = left then left, LR = left then right, and so on.':t.t+' is in the '+W[cs[1]]+' subtree of the '+W[cs[0]]+' child of '+v[z]+'.');tDraw();return}
+ var n=tToN(v,z),Z=n.k,y=cs[0]=="L"?n.l:n.r,Y=y.k,x=cs[1]=="L"?y.l:y.r,X=x.k,bf=sg(tH(v,2*z+1)-tH(v,2*z+2)),F=[];
+ function snap(nn,cap,hl){var w=v.slice();tClr(w,z);tPut(w,z,nn);F.push({v:w,c:cap,hl:hl})}
+ function kid(m){return m?m.k:null}
+ F.push({v:v.slice(),c:'Before: '+Z+' has balance factor '+bf+'. The new node '+t.t+' went '+W[cs[0]]+' from '+Z+' (to '+Y+'), then '+W[cs[1]]+': the '+cs+' case. The nodes involved are outlined in green.',hl:[Z,Y,X]});
+ if(cs=="LL"){var m=kid(y.r);n=rotR(n);snap(n,'Rotate right at '+Z+': '+Y+' moves up into its place and '+Z+' becomes '+Y+'\'s right child.'+(m!=null?' '+Y+'\'s old right child '+m+' moves across to become '+Z+'\'s left child (it is bigger than '+Y+' and smaller than '+Z+').':'')+' Every balance factor is now -1, 0 or +1.',[Z,Y,X])}
+ else if(cs=="RR"){var m=kid(y.l);n=rotL(n);snap(n,'Rotate left at '+Z+': '+Y+' moves up into its place and '+Z+' becomes '+Y+'\'s left child.'+(m!=null?' '+Y+'\'s old left child '+m+' moves across to become '+Z+'\'s right child (it is bigger than '+Z+' and smaller than '+Y+').':'')+' Every balance factor is now -1, 0 or +1.',[Z,Y,X])}
+ else if(cs=="LR"){var m1=kid(x.l),m2=kid(x.r);n.l=rotL(n.l);snap(n,'Step 1: rotate left at '+Y+': '+X+' moves up and '+Y+' becomes its left child.'+(m1!=null?' '+X+'\'s left child '+m1+' moves across to '+Y+'\'s right.':'')+' The shape is now LL (left, then left).',[Z,Y,X]);
+  n=rotR(n);snap(n,'Step 2: rotate right at '+Z+': '+X+' moves up into its place, with '+Y+' on its left and '+Z+' on its right.'+(m2!=null?' '+X+'\'s right child '+m2+' moves across to '+Z+'\'s left.':'')+' Every balance factor is now -1, 0 or +1.',[Z,Y,X])}
+ else{var m1=kid(x.r),m2=kid(x.l);n.r=rotR(n.r);snap(n,'Step 1: rotate right at '+Y+': '+X+' moves up and '+Y+' becomes its right child.'+(m1!=null?' '+X+'\'s right child '+m1+' moves across to '+Y+'\'s left.':'')+' The shape is now RR (right, then right).',[Z,Y,X]);
+  n=rotL(n);snap(n,'Step 2: rotate left at '+Z+': '+X+' moves up into its place, with '+Z+' on its left and '+Y+' on its right.'+(m2!=null?' '+X+'\'s left child '+m2+' moves across to '+Z+'\'s right.':'')+' Every balance factor is now -1, 0 or +1.',[Z,Y,X])}
+ t.v=F[F.length-1].v;t.steps=F;t.si=0;t.vis=[];t.done=1;rec(true);
+ t.m='<span class="ok">Correct: '+cs+' rotation'+(cs.charAt(0)==cs.charAt(1)?' (a single rotation)':' (a double rotation)')+'.</span> Press Next to watch it step by step.';
+ tDraw()}
+function tTap(i){var t=tr,v=t.v,n=t.vis.length,l=n?t.vis[n-1]:-1,e,k=t.k;
+ if(t.done)return;
+ if(k=="tm"){var q=t.q[t.qi];if(v[i]!=null&&(q.ty=="leaf"||q.ty=="int")){var j=t.sel.indexOf(i);if(j>=0)t.sel.splice(j,1);else t.sel.push(i);tDraw()}return}
+ if(k=="b"||k=="d")return;
+ if(k=="x"&&t.ph>0){if(t.ph==2&&v[i]!=null)xTap(i);tDraw();return}
+ if(k=="ai"&&t.ph>0){if(t.ph==1&&v[i]!=null)aiTap(i);tDraw();return}
+ if(k=="t")e=tOrd(t.ty,0,v,[])[n];else if(k=="i"||k=="ai")e=!n?0:(t.t<v[l]?2*l+1:2*l+2);else e=!n?0:(v[l]==t.t?-1:(t.t<v[l]?2*l+1:2*l+2));
+ if(e===undefined||e<0)return;
+ if(i!=e){rec(false);t.m='<span class="bad">Not that one.</span> '+(k=="t"?"Re-read the "+t.ty+" rule.":(!n?"Start at the root.":"Compare "+t.t+" with "+v[l]+": smaller goes left, larger goes right."))}
+ else if((k=="i"||k=="ai")&&v[i]==null){v[i]=t.t;t.vis.push(i);
+  if(k=="i"){t.done=1;rec(true);t.m='<span class="ok">Inserted '+t.t+' as the '+(i%2?"left":"right")+' child of '+v[l]+' after '+n+' comparison(s).</span> Insertion follows the same path as a search, then adds a new leaf.'}
+  else{t.z=aiFind(v,i);t.cs=t.z<0?"":aiCase(t.z,i);t.ph=1;t.w=0;t.vis=[i];t.m='Inserted '+t.t+'. Now check the balance: tap the <b>lowest</b> unbalanced node above it, or press Still balanced if every node is within -1..+1.'}}
+ else{t.vis.push(i);
+  if(k=="x"&&v[i]==t.t){t.ph=1;t.w=0;t.m="Found "+t.t+". Which deletion case applies?"}
+  else{var d=k=="t"?t.vis.length==t.n:k=="s"&&v[i]==t.t;
+   if(d){rec(true);t.done=1;t.m='<span class="ok">'+(k=="t"?"Traversal complete!":"Found "+t.t+" after "+t.vis.length+" node(s).")+'</span>'}
+   else t.m=k=="t"?"Correct. Next node?":"Compare "+t.t+" with "+v[i]+", then tap the next "+(k=="i"||k=="ai"?"node or empty spot.":"node.")}}
+ tDraw()}
+
+/* ---- B-Tree (order m): nodes are {k:[keys], c:[children]} ---- */
+var bt={k:"Bs",m:3},btN=[];
+function btMin(m){return Math.ceil(m/2)-1}
+function btLeaf(n){return !n.c.length}
+function btPath(r,x){var p=[],n=r;while(1){p.push(n);var i=0;while(i<n.k.length&&x>n.k[i])i++;if((i<n.k.length&&n.k[i]==x)||btLeaf(n))return p;n=n.c[i]}}
+function btPar(r,n){var f=null;(function g(a){a.c.forEach(function(c){if(c==n)f=a;else g(c)})})(r);return f}
+function btKeys(n){var a=n.k.slice();n.c.forEach(function(c){a=a.concat(btKeys(c))});return a}
+function btHas(r,x){return btKeys(r).indexOf(x)>=0}
+function btCp(n){return{k:n.k.slice(),c:n.c.map(btCp)}}
+function btHt(n){return btLeaf(n)?1:1+btHt(n.c[0])}
+function btPutK(n,x){var i=0;while(i<n.k.length&&n.k[i]<x)i++;n.k.splice(i,0,x);return i}
+function btSplit(root,n){var mid=Math.floor(n.k.length/2),med=n.k[mid],p=btPar(root,n),rt={k:n.k.slice(mid+1),c:n.c.slice(mid+1)};n.k=n.k.slice(0,mid);n.c=n.c.slice(0,mid+1);
+ if(!p)return{root:{k:[med],c:[n,rt]},p:null};var i=p.c.indexOf(n);p.k.splice(i,0,med);p.c.splice(i+1,0,rt);return{root:root,p:p}}
+function btInsA(root,x,m){if(!root)return{k:[x],c:[]};var p=btPath(root,x),n=p[p.length-1];btPutK(n,x);while(n&&n.k.length>=m){var s=btSplit(root,n);root=s.root;n=s.p}return root}
+function btFixKind(root,n,m){if(n==root)return"root";var mn=btMin(m);if(n.k.length>=mn)return"ok";var p=btPar(root,n),i=p.c.indexOf(n);
+ if(i>0&&p.c[i-1].k.length>mn)return"left";if(i<p.c.length-1&&p.c[i+1].k.length>mn)return"right";return"merge"}
+function btApply(root,n,f){var p=btPar(root,n),i=p.c.indexOf(n),s;
+ if(f=="left"){s=p.c[i-1];n.k.unshift(p.k[i-1]);p.k[i-1]=s.k.pop();if(s.c.length)n.c.unshift(s.c.pop())}
+ else if(f=="right"){s=p.c[i+1];n.k.push(p.k[i]);p.k[i]=s.k.shift();if(s.c.length)n.c.push(s.c.shift())}
+ else if(i>0){s=p.c[i-1];s.k=s.k.concat([p.k[i-1]],n.k);s.c=s.c.concat(n.c);p.k.splice(i-1,1);p.c.splice(i,1)}
+ else{s=p.c[1];n.k=n.k.concat([p.k[0]],s.k);n.c=n.c.concat(s.c);p.k.splice(0,1);p.c.splice(1,1)}}
+function btDelA(root,x,m){var kinds=[],p=btPath(root,x),n=p[p.length-1],i=n.k.indexOf(x);
+ if(!btLeaf(n)){kinds.push("internal");var q=n.c[i];while(!btLeaf(q))q=q.c[q.c.length-1];n.k[i]=q.k.pop();n=q}else n.k.splice(i,1);
+ while(1){var f=btFixKind(root,n,m);if(f=="ok")break;if(f=="root"){if(!root.k.length&&root.c.length)root=root.c[0];break}kinds.push(f);var par=btPar(root,n);btApply(root,n,f);n=par}
+ if(!kinds.length)kinds.push("simple");return{root:root,kinds:kinds}}
+function btGen(m){var r;for(var g=0;g<300;g++){var c=m==3?6+rnd(4):10+rnd(7),s=new Set();r=null;while(s.size<c)s.add(1+rnd(99));s.forEach(function(x){r=btInsA(r,x,m)});var h=btHt(r);if(h>=2&&h<=3)break}return r}
+function btWhy(n,x){var k=n.k,i=0;while(i<k.length&&x>k[i])i++;return x+(i==0?' is less than '+k[0]+', so go to the leftmost child.':i==k.length?' is greater than '+k[k.length-1]+', so go to the rightmost child.':' is between '+k[i-1]+' and '+k[i]+', so go to the child between them.')}
+function btNew(k,m){m=m||bt.m||3;var r=btGen(m),o={k:k,m:m,r:r,vis:[],ph:0,w:0,done:0,cur:null,hk:null,msg:"",rec:[],steps:null,si:0,npos:null},ks=btKeys(r),x,g;
+ if(k=="Bs"){o.t=ks[rnd(ks.length)];o.msg="Start at the root."}
+ if(k=="Bi"){var want=Math.random()<.7;for(g=0;g<400;g++){x=1+rnd(99);if(ks.indexOf(x)>=0)continue;var p=btPath(r,x);if((p[p.length-1].k.length==m-1)==want)break}while(ks.indexOf(x)>=0)x=1+rnd(99);o.t=x;o.msg="Start at the root."}
+ if(k=="Bd"){var cat={};ks.forEach(function(y){var a=btDelA(btCp(r),y,m).kinds[0],c=a=="left"||a=="right"?"borrow":a;(cat[c]=cat[c]||[]).push(y)});
+  var cs=tShuf(Object.keys(cat))[0];o.t=tShuf(cat[cs])[0];o.msg="Start at the root."}
+ bt=o;btDraw()}
+/* snapshot of the tree for the step-by-step replay: flags mark visited (blue) and over/underflowing (red) nodes */
+function btSnap(cap,o){var b=bt;o=o||{};var vis=o.vis||[],red=o.red||null;
+ function cp(n){return{k:n.k.slice(),c:n.c.map(cp),vis:vis.indexOf(n)>=0,red:n===red}}
+ b.rec.push({r:cp(b.r),c:cap,g:o.g||[],x:o.x||[]})}
+function btFinish(){var b=bt;b.done=1;b.cur=null;rec(true);if(b.rec.length>1){b.steps=b.rec;b.si=0;b.msg+=' Press Next to replay it step by step.'}}
+function btLay(r){var KW=32,G=22,cur=10,lv=0;function wd(n){return Math.max(1,n.k.length)*KW}
+ function pl(n,d){n.d=d;lv=Math.max(lv,d);if(btLeaf(n)){n.x=cur+wd(n)/2;cur+=wd(n)+G}else{n.c.forEach(function(c){pl(c,d+1)});n.x=(n.c[0].x+n.c[n.c.length-1].x)/2}}
+ pl(r,0);var mn=1e9,mx=0;(function f(n){mn=Math.min(mn,n.x-wd(n)/2);mx=Math.max(mx,n.x+wd(n)/2);n.c.forEach(f)})(r);
+ var off=10-mn;(function f(n){n.x+=off;n.c.forEach(f)})(r);return{W:mx+off+10,lv:lv}}
+function btSvg(){var b=bt,st=b.steps?b.steps[b.si]:null,r=st?st.r:b.r,KW=32,KH=30,VY=72,pos={};btN=[];
+ var L=btLay(r),W=Math.max(L.W,200),lv=L.lv;
+ if(b.steps)b.steps.forEach(function(s){var q=btLay(s.r);W=Math.max(W,q.W);lv=Math.max(lv,q.lv)});btLay(r);
+ function wd(n){return Math.max(1,n.k.length)*KW}
+ var H=lv*VY+KH+24,s='<div style="overflow-x:auto"><svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" style="max-width:100%">';
+ (function f(n){var x0=n.x-wd(n)/2,y=12+n.d*VY;n.c.forEach(function(c,i){s+='<line x1="'+(x0+i*KW)+'" y1="'+(y+KH)+'" x2="'+c.x+'" y2="'+(12+c.d*VY)+'" stroke="var(--mu)"/>';f(c)})})(r);
+ (function f(n){var id=btN.length;btN.push(n);var w=wd(n),x0=n.x-w/2,y=12+n.d*VY,vis=st?n.vis:b.vis.indexOf(n)>=0,red=st?n.red:(b.cur==n&&!b.done);
+  if(!n.k.length)s+='<rect x="'+x0+'" y="'+y+'" width="'+w+'" height="'+KH+'" rx="5" style="fill:var(--card);stroke:var(--bad);stroke-width:2;stroke-dasharray:4 3"/>';
+  n.k.forEach(function(x,j){var gk=st?st.g.indexOf(x)>=0:(b.hk&&b.hk.n==n&&b.hk.j==j),xk=st&&st.x.indexOf(x)>=0,fill=gk?"var(--ok)":xk?"var(--bad)":vis?"var(--ac)":"var(--card)",on=gk||xk||vis,px=x0+j*KW;pos[x]=[px,y];
+   s+='<g data-k="'+x+'" transform="translate('+px+','+y+')" style="cursor:pointer" onclick="btTap('+id+','+j+')"><rect width="'+KW+'" height="'+KH+'" style="fill:'+fill+';stroke:'+(gk?"var(--ok)":xk?"var(--bad)":vis?"var(--ac)":"var(--mu)")+';stroke-width:1.5"/><text x="'+(KW/2)+'" y="20" text-anchor="middle" style="font-size:14px;font-weight:600;fill:'+(on?"#fff":"var(--tx)")+'">'+x+'</text></g>'});
+  if(red)s+='<rect class="btr" x="'+(x0-4)+'" y="'+(y-4)+'" width="'+(w+8)+'" height="'+(KH+8)+'" rx="6" style="fill:none;stroke:var(--bad);stroke-width:3;pointer-events:none"/>';
+  n.c.forEach(f)})(r);
+ b.npos=pos;return s+'</svg></div>'}
+function btDraw(){var b=bt,h=w3Menu(b.k),mn=btMin(b.m),st=b.steps?b.steps[b.si]:null,c2='';
+ h+='<div class="row tabs">'+[3,5].map(function(m){return'<button class="'+(b.m==m?"on":"")+'" onclick="btNew(bt.k,'+m+')">Order '+m+'</button>'}).join("")+'</div>';
+ h+='<p class="mu">Order '+b.m+': each node holds at most '+(b.m-1)+' keys and '+b.m+' children. Every node except the root needs at least '+mn+' key'+(mn>1?"s":"")+'. All leaves are on the same level.</p>';
+ h+='<p>'+(b.k=="Bs"?'Find <b>'+b.t+'</b>. Start at the root and tap each node you would visit.':b.k=="Bi"?'Insert <b>'+b.t+'</b>. Tap each node on the way down to the leaf where it belongs.':'Delete <b>'+b.t+'</b>. Tap each node on the way down until you reach the node that holds it.')+'</p>';
+ var from=b.npos;h+=btSvg();
+ if(b.k=="Bd"&&b.ph==2&&!b.done)c2+='<div class="row"><button onclick="btFix(\'left\')">Borrow from left sibling</button><button onclick="btFix(\'right\')">Borrow from right sibling</button><button onclick="btFix(\'merge\')">Merge with a sibling</button></div>';
+ if(st)c2+='<div class="card" style="margin:6px 0"><b>'+(b.k=="Bi"?"Insertion":"Deletion")+', step by step</b><p style="min-height:3em;margin:6px 0">'+st.c+'</p><div class="row"><button onclick="btStepView(-1)"'+(b.si?'':' disabled')+'>Prev</button><button class="p" onclick="btStepView(1)"'+(b.si<b.steps.length-1?'':' disabled')+'>Next</button><span class="mu">Step '+(b.si+1)+' of '+b.steps.length+'</span></div></div>';
+ $("vz").innerHTML=h+c2+'<p id="mm">'+b.msg+'</p><button onclick="btNew(bt.k)">New tree</button>';
+ if(b.anim&&from){b.anim=0;var to=b.npos,gs=document.querySelectorAll('#vz g[data-k]');
+  gs.forEach(function(g){var a=from[g.getAttribute("data-k")];if(a){g.style.transition="none";g.style.transform="translate("+a[0]+"px,"+a[1]+"px)"}else{g.style.transition="none";g.style.opacity=0}});
+  document.querySelectorAll('#vz line,#vz .btr').forEach(function(e){e.style.opacity=0});void document.body.offsetWidth;
+  gs.forEach(function(g){var p=to[g.getAttribute("data-k")];g.style.transition="transform .6s ease,opacity .6s";g.style.transform="translate("+p[0]+"px,"+p[1]+"px)";g.style.opacity=1});
+  setTimeout(function(){document.querySelectorAll('#vz line,#vz .btr').forEach(function(e){e.style.transition="opacity .3s";e.style.opacity=1})},600)}}
+function btStepView(d){var b=bt;if(!b.steps)return;var j=Math.max(0,Math.min(b.steps.length-1,b.si+d));if(j==b.si)return;b.si=j;b.anim=1;btDraw()}
+function btStep(n,pre,gv,noun){var b=bt,mn=btMin(b.m),f=btFixKind(b.r,n,b.m);noun=noun||"The leaf";
+ if(f=="root"){if(!b.r.k.length&&b.r.c.length){btSnap(pre+'The root is now empty.',{g:gv,red:b.r});b.r=b.r.c[0];
+   btSnap('The empty root is removed and its only child becomes the new root, so the tree is one level shorter. Every leaf is still on the same level.');pre+='The root is now empty, so its only child becomes the new root and the tree is one level shorter. '}
+  else{if(n.k.length<mn)pre+='The root is allowed to have fewer keys than the minimum. ';btSnap(pre+'Done.',{g:gv})}
+  b.msg='<span class="ok">Done.</span> '+pre;btFinish();return}
+ if(f=="ok"){var t2=noun+' still has '+n.k.length+' key(s), at least the minimum of '+mn+', so nothing else changes.';btSnap(pre+t2,{g:gv});b.msg='<span class="ok">Done.</span> '+pre+t2;btFinish();return}
+ btSnap(pre+noun+' now has '+n.k.length+' key(s), fewer than the minimum of '+mn+', so it must be fixed.',{g:gv,red:n});
+ b.ph=2;b.cur=n;b.w=0;b.msg=pre+'The node outlined in red now has '+n.k.length+' key(s), fewer than the minimum of '+mn+'. How do you fix it?'}
+var BTF={left:"borrow from the left sibling",right:"borrow from the right sibling",merge:"merge with a sibling"};
+function btFix(ch){var b=bt;if(b.ph!=2||b.done)return;var n=b.cur,f=btFixKind(b.r,n,b.m);
+ if(ch!=f){rec(false);b.w++;b.msg='<span class="bad">Not quite.</span> '+(b.w<2?'A sibling can lend a key only if it has more than the minimum ('+btMin(b.m)+'). Check the left sibling first, then the right. Merge only if neither can lend.':'The correct fix here is to '+BTF[f]+'.');btDraw();return}
+ var p=btPar(b.r,n),i=p.c.indexOf(n),cap,gv;
+ if(f=="left"){var S=p.k[i-1],K=p.c[i-1].k[p.c[i-1].k.length-1];gv=[S,K];cap='Borrow from the left sibling: the separating key '+S+' moves down from the parent into the node, and the sibling\'s largest key '+K+' moves up to take its place. The keys stay in order.'}
+ else if(f=="right"){var S=p.k[i],K=p.c[i+1].k[0];gv=[S,K];cap='Borrow from the right sibling: the separating key '+S+' moves down from the parent into the node, and the sibling\'s smallest key '+K+' moves up to take its place. The keys stay in order.'}
+ else{var S=i>0?p.k[i-1]:p.k[0];gv=[S];cap='Merge: neither sibling can lend, so the node, its '+(i>0?'left':'right')+' sibling and the separating key '+S+' from the parent combine into one node. The parent loses a key.'}
+ btApply(b.r,n,f);b.hk=null;b.vis=[];btStep(p,cap+' ',gv,"The parent");btDraw()}
+function btTap(id,j){var b=bt,n=btN[id];if(!n||b.done)return;
+ if(b.ph==0){var p=btPath(b.r,b.t),e=p[b.vis.length];
+  if(n!=e){rec(false);b.msg='<span class="bad">Not that node.</span> '+(b.vis.length?btWhy(b.vis[b.vis.length-1],b.t):'Start at the root.');btDraw();return}
+  b.vis.push(n);var i=n.k.indexOf(b.t);
+  if(b.k=="Bs"){if(i>=0){b.done=1;b.hk={n:n,j:i};rec(true);b.msg='<span class="ok">Found '+b.t+' after visiting '+b.vis.length+' node(s).</span> Each node visited is one disk read. Because each node holds many keys, the tree stays short and there are few reads.'}
+   else if(btLeaf(n)){b.done=1;rec(true);b.msg='<span class="ok">'+b.t+' is not in the tree.</span>'}else b.msg=btWhy(n,b.t)+' Tap the next node.'}
+  else if(b.k=="Bi"){if(btLeaf(n)){btSnap('Insert '+b.t+': follow the keys from the root down to the leaf where it belongs (blue).',{vis:b.vis.slice()});
+    var jj=btPutK(n,b.t);b.hk={n:n,j:jj};
+    if(n.k.length<b.m){var t2=b.t+' goes into the leaf in sorted order. The leaf now has '+n.k.length+' key(s), within the maximum of '+(b.m-1)+', so no split is needed.';btSnap(t2,{g:[b.t]});b.msg='<span class="ok">Correct.</span> '+t2;btFinish()}
+    else{btSnap(b.t+' goes into the leaf in sorted order. The leaf now has '+n.k.length+' keys, one more than the maximum of '+(b.m-1)+', so it must split.',{g:[b.t],red:n});
+     b.ph=1;b.cur=n;b.msg=b.t+' goes into this leaf in sorted order, but now the leaf has '+n.k.length+' keys and the maximum is '+(b.m-1)+'. Tap the <b>median</b> key: it moves up to the parent and the node splits in two.'}}
+   else b.msg=btWhy(n,b.t)+' Tap the next node.'}
+  else{if(i<0)b.msg=btWhy(n,b.t)+' Tap the next node.';
+   else{btSnap('Delete '+b.t+': follow the keys from the root down to the node that holds it (blue).',{vis:b.vis.slice(),x:[b.t]});
+    if(btLeaf(n)){n.k.splice(i,1);b.vis=[];btStep(n,b.t+' is in a leaf, so it is simply removed. ')}
+    else{b.ph=1;b.cur=n;b.msg=b.t+' is in an internal node. Replace it with its <b>in-order predecessor</b>: the largest key in its left subtree. Tap that key.'}}}
+  btDraw();return}
+ if(b.k=="Bi"&&b.ph==1){var c=b.cur,mid=Math.floor(c.k.length/2);
+  if(n!=c||j!=mid){rec(false);b.msg='<span class="bad">Not quite.</span> The median is the middle key of the node outlined in red: it has '+c.k.length+' keys, so the median is key number '+(mid+1)+'.';btDraw();return}
+  var med=c.k[mid],lo=c.k.slice(0,mid).join(", "),hi=c.k.slice(mid+1).join(", "),s=btSplit(b.r,c),nr=!s.p;b.r=s.root;b.vis=[];var hd=s.p||s.root;b.hk={n:hd,j:hd.k.indexOf(med)};
+  var cap='Split at the median '+med+': '+lo+(lo.indexOf(',')>=0?' stay':' stays')+' in the left node, '+hi+(hi.indexOf(',')>=0?' move':' moves')+' to a new right node, and '+med+(nr?' moves up to become a new root. The tree grows one level taller, so every leaf stays on the same level.':' moves up into the parent.');
+  if(s.p&&s.p.k.length>=b.m){btSnap(cap+' The parent now has '+s.p.k.length+' keys, more than '+(b.m-1)+', so it must split too.',{g:[med],red:s.p});b.cur=s.p;b.msg='Split: '+med+' moved up. Now the parent has '+s.p.k.length+' keys, more than '+(b.m-1)+', so it must split too. Tap its median.'}
+  else{btSnap(cap+(nr?'':' Every node now has at most '+(b.m-1)+' keys.'),{g:[med]});b.msg='<span class="ok">Split complete.</span> '+med+(nr?' became the new root, so the tree grew one level taller. A B-Tree grows at the root, which keeps every leaf on the same level.':' moved up into the parent. Every node now has at most '+(b.m-1)+' keys.');btFinish()}
+  btDraw();return}
+ if(b.k=="Bd"&&b.ph==1){var c=b.cur,i=c.k.indexOf(b.t),q=c.c[i];while(!btLeaf(q))q=q.c[q.c.length-1];
+  if(n!=q||j!=q.k.length-1){rec(false);b.w++;b.msg='<span class="bad">Not quite.</span> '+(b.w<2?'Go to the child just left of '+b.t+', then keep taking the rightmost child until you reach a leaf. Its largest key is the predecessor.':'The predecessor is '+q.k[q.k.length-1]+'.');btDraw();return}
+  var pd=q.k.pop();c.k[i]=pd;b.w=0;b.vis=[];b.hk={n:c,j:i};btStep(q,b.t+' is in an internal node, so its in-order predecessor '+pd+' (the largest key in its left subtree) takes its place and is removed from its leaf. ',[pd]);btDraw()}}
+V[3]=function(){tMode("s")};
+V[6]=function(){tNew("t")};
 /* ---- Week 5 (BFS/DFS) and Week 12 (Dijkstra); undirected or directed ---- */
 var G=[[0,1,4],[0,2,2],[1,2,1],[1,3,5],[2,4,8],[3,4,2],[3,5,6],[4,5,3]],gs={},NM="ABCDEF";
 function nb(u){var r=[];G.forEach(function(e){if(e[0]==u)r.push([e[1],e[2]]);if(!gs.dir&&e[1]==u)r.push([e[0],e[2]])});return r.sort(function(a,b){return a[0]-b[0]})}
