@@ -152,6 +152,8 @@
     'Slides or file would not open',
     'Presenter had to leave'
   ];
+  const NEEDS_BACKEND = 5;   // must match BACKEND_VERSION in Code.gs
+  const OUTDATED = 'The Apps Script backend is out of date. Paste the latest Code.gs, then Deploy > Manage deployments > pencil icon > Version: New version > Deploy.';
   // =======================================================================
 
   const isAdmin = new URLSearchParams(location.search).has('admin');
@@ -243,7 +245,7 @@
     setBusy(true);
     try { state = await api(action, payload); setBusy(false); setMsg(''); renderAdmin(); }
     catch (e) {
-      setBusy(false); setMsg(e.message, 'err');
+      setBusy(false); setMsg(/Unknown action/.test(e.message) ? OUTDATED : e.message, 'err');
       if (/passcode/i.test(e.message)) return signOut();
       try { state = await api('state'); renderAdmin(); } catch {}
     }
@@ -332,6 +334,7 @@
     $('#n-done').textContent = s.completed.length; $('#n-miss').textContent = s.missed.length;
     $('#hint-up').hidden = false; $('#hint-miss').hidden = true;
     renderToolbar();
+    if ((s.backendVersion || 0) < NEEDS_BACKEND) setMsg(OUTDATED, 'err');
   }
   function fill(sel, list, col) {
     const l = $(sel); l.replaceChildren();
