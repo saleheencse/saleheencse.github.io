@@ -157,7 +157,7 @@
     <button class="btn" id="b-reset">Start new round</button>
     <input type="text" id="title-in" placeholder="Title shown to students" aria-label="Title">
     <a id="student-link" href="?" target="_blank" style="font-size:.85rem">Student view ↗</a>
-    <button class="btn" id="b-copy" title="Copy the link to give to this class">Copy student link</button>
+    <button class="btn" id="b-copy" title="Copy the student link (the same link for every class; it shows whichever class is visible)">Copy student link</button>
   </div>
   <div id="msg"></div>
 
@@ -250,7 +250,7 @@
       ]
     }
   };
-  const NEEDS_BACKEND = 9;   // must match BACKEND_VERSION in Code.gs
+  const NEEDS_BACKEND = 10;   // must match BACKEND_VERSION in Code.gs
   const OUTDATED = 'The Apps Script backend is out of date. Paste the latest Code.gs, then Deploy > Manage deployments > pencil icon > Version: New version > Deploy.';
   // =======================================================================
 
@@ -482,7 +482,7 @@
 
   function studentUrl() {
     const u = new URL(location.href);
-    u.search = state && state.classId ? '?class=' + encodeURIComponent(state.classId) : '';
+    u.search = '';   // one link for everyone: it shows whichever class is currently visible
     u.hash = '';
     return u.toString();
   }
@@ -506,7 +506,7 @@
       try {
         state = await api('addClass', { name: $('#cl-name').value, spreadsheet: $('#cl-ss').value, tab: $('#cl-tab').value });
         dlg.close(); renderAdmin();
-        setMsg('Class added and selected. Use "Copy student link" to get the link for this class.', 'ok');
+        setMsg('Class added and selected. Students use the same link for every class; it shows whichever class is visible.', 'ok');
       } catch (err) {
         $('#cl-err').textContent = err.message;
         if (/passcode/i.test(err.message)) { dlg.close(); signOut(); }
