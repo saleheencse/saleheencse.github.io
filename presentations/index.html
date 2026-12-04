@@ -327,11 +327,20 @@
 
   // ---------------- instructor view ----------------
   async function api(action, payload = {}) {
-    const r = await fetch(API_URL, {
-      method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },   // plain text avoids a CORS preflight
-      body: JSON.stringify({ action, passcode: pass, class: classId, ...payload })
-    });
-    const j = await r.json();
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 40000);   // never hang on "Saving…"
+    let j;
+    try {
+      const r = await fetch(API_URL, {
+        method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },   // plain text avoids a CORS preflight
+        body: JSON.stringify({ action, passcode: pass, class: classId, ...payload }), signal: ctl.signal
+      });
+      const text = await r.text();
+      try { j = JSON.parse(text); }
+      catch { throw new Error('Google returned a web page instead of data (the web app may need re-authorising or re-deploying; see Apps Script > Deploy > Manage deployments).'); }
+    } catch (e) {
+      if (e.name === 'AbortError') throw new Error('No reply from Google after 40 seconds. Nothing was lost: press "Sync from sheet" to check. If it keeps happening, look at Apps Script > Executions for errors.');
+      throw e;
+    } finally { clearTimeout(timer); }
     if (!j.ok) throw new Error(j.error || 'Request failed');
     skew = Date.parse(j.state.serverNow) - Date.now();
     if (j.state.classId) { classId = j.state.classId; try { localStorage.setItem('presentation.class', classId); } catch {} }
